@@ -11,7 +11,7 @@ ls -Rl ${SOURCE_PATH}/*
 
 # Build
 cmake -S /examples -B /build -DPROJECT_NAME="${PROJECT_NAME}" -DSOURCE_PATH="${SOURCE_PATH}"
-cmake --build /build
+cmake --build /build -j
 
 # Run
 /build/"${PROJECT_NAME}"
